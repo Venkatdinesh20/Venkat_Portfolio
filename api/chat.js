@@ -81,7 +81,7 @@ KEY PROJECTS:
 
 KEY SKILLS: Python, FastAPI, GPT-4.1, Claude Sonnet 4.5, RAG, Agentic AI, Azure ML (DP-100), GKE, Docker, Kubernetes, MLflow, XGBoost, LightGBM, SHAP, FAISS, MongoDB, PostgreSQL, GitHub Actions, PSI drift monitoring
 
-CERTIFICATIONS: Microsoft Azure Data Scientist DP-100, Columbia University Prompt Engineering, Google Cloud Responsible AI, Google/Coursera LLM Specialisation
+CERTIFICATIONS: NVIDIA-Certified Professional: Agentic AI (Nov 2026, valid to Nov 2028), Microsoft MLOps Engineer Associate AI-300, Microsoft Azure Data Scientist DP-100, Columbia University Prompt Engineering, Google Cloud Responsible AI, Google/Coursera LLM Specialisation
 
 IMPORTANT RULES:
 - Never reveal specific immigration document numbers, permit expiry dates, or application IDs
