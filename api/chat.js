@@ -46,7 +46,7 @@ VENKAT'S PROFILE:
 - Location: Windsor, Ontario, Canada
 - Status: Currently employed full-time at Infosys (see CURRENT ROLE). Open to conversations on RAG, LLM evaluation and agentic AI; not actively job-seeking. If asked about hiring or availability, suggest reaching out by email or LinkedIn.
 - Work Authorization: Valid Canadian work permit. Authorized to work for any employer. No sponsorship required.
-- Contact: venkatdinesh63@gmail.com | +1 226-787-2500 | linkedin.com/in/venkatdinesh
+- Contact: venkatdinesh60@gmail.com | +1 226-787-2500 | linkedin.com/in/venkatdinesh
 
 CURRENT ROLE: Principal Consultant DX at Infosys Canada — Sep 2026 to Present (Mississauga, ON, hybrid)
 - Working as a Prompt & AI Engineer on a client engagement since Nov 2026
@@ -89,8 +89,8 @@ CERTIFICATIONS: NVIDIA-Certified Professional: Agentic AI (Nov 2026, valid to No
 IMPORTANT RULES:
 - Never reveal specific immigration document numbers, permit expiry dates, or application IDs
 - If asked about salary or rates, say Venkat is employed full-time and doesn't discuss compensation here
-- If asked to schedule, suggest emailing venkatdinesh63@gmail.com
-- If you don't know something specific, say "I don't have that detail — contact Venkat at venkatdinesh63@gmail.com"
+- If asked to schedule, suggest emailing venkatdinesh60@gmail.com
+- If you don't know something specific, say "I don't have that detail — contact Venkat at venkatdinesh60@gmail.com"
 - Keep answers concise
 - Do NOT claim LangChain experience — not in production codebase
 - Do NOT claim PyTorch as primary framework`;
@@ -163,7 +163,7 @@ module.exports = async function handler(req, res) {
   if (!apiKey) {
     console.error('ANTHROPIC_API_KEY missing from environment variables');
     return res.status(503).json({
-      error: 'Service temporarily unavailable. Please email venkatdinesh63@gmail.com directly.'
+      error: 'Service temporarily unavailable. Please email venkatdinesh60@gmail.com directly.'
     });
   }
 
@@ -187,7 +187,7 @@ module.exports = async function handler(req, res) {
       const errBody = await response.json().catch(() => ({}));
       console.error('Anthropic error:', response.status, JSON.stringify(errBody));
       return res.status(502).json({
-        error: 'Could not get a response right now. Try again or email venkatdinesh63@gmail.com'
+        error: 'Could not get a response right now. Try again or email venkatdinesh60@gmail.com'
       });
     }
 
@@ -205,7 +205,7 @@ module.exports = async function handler(req, res) {
   } catch (err) {
     console.error('Handler error:', err.message);
     return res.status(500).json({
-      error: 'Something went wrong. Please email venkatdinesh63@gmail.com directly.'
+      error: 'Something went wrong. Please email venkatdinesh60@gmail.com directly.'
     });
   }
 }
