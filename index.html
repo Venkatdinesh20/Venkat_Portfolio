@@ -684,7 +684,7 @@
         <div class="contact-big">Let's<em>talk.</em></div>
         <p style="font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:32px;font-weight:300;max-width:400px;">Happy to talk RAG, LLM evaluation and agentic AI — collaborations, speaking and mentoring. I reply within 24 hours.</p>
         <div class="contact-links">
-          <a href="mailto:venkatdinesh63@gmail.com" class="cl"><div class="cl-ico">✉</div><div><div class="cl-label">Email</div><div class="cl-val">venkatdinesh63@gmail.com</div></div></a>
+          <a href="mailto:venkatdinesh60@gmail.com" class="cl"><div class="cl-ico">✉</div><div><div class="cl-label">Email</div><div class="cl-val">venkatdinesh60@gmail.com</div></div></a>
           <a href="https://linkedin.com/in/venkatdinesh" target="_blank" rel="noopener noreferrer" class="cl"><div class="cl-ico">💼</div><div><div class="cl-label">LinkedIn</div><div class="cl-val">in/venkatdinesh</div></div></a>
           <a href="tel:+12267872500" class="cl"><div class="cl-ico">📱</div><div><div class="cl-label">Phone / WhatsApp</div><div class="cl-val">+1 226-787-2500</div></div></a>
           <a href="https://github.com/Venkatdinesh20" target="_blank" rel="noopener noreferrer" class="cl"><div class="cl-ico">⌨</div><div><div class="cl-label">GitHub</div><div class="cl-val">github.com/Venkatdinesh20</div></div></a>
@@ -856,11 +856,11 @@ async function sendChat(msg){
     if(data.reply){
       addMsg(data.reply,'bot');
     }else{
-      addMsg(data.error||"Sorry, something went wrong. Email venkatdinesh63@gmail.com!",'bot');
+      addMsg(data.error||"Sorry, something went wrong. Email venkatdinesh60@gmail.com!",'bot');
     }
   }catch(e){
     typing.remove();
-    addMsg("API not configured yet. Contact Venkat directly: venkatdinesh63@gmail.com",'bot');
+    addMsg("API not configured yet. Contact Venkat directly: venkatdinesh60@gmail.com",'bot');
   }
   chatSend.disabled=false;
 }
@@ -924,7 +924,7 @@ cf.addEventListener('submit',async e=>{
     const data=await res.json();
     if(data.success){fst.className='fs ok';fst.textContent="✓ Sent! I'll reply within 24 hours.";cf.reset()}
     else throw new Error(data.message||'Failed');
-  }catch(err){fst.className='fs err';fst.textContent='✗ '+err.message+' — Email: venkatdinesh63@gmail.com'}
+  }catch(err){fst.className='fs err';fst.textContent='✗ '+err.message+' — Email: venkatdinesh60@gmail.com'}
   finally{btn.disabled=false;btn.textContent='Send Message →'}
 });
 </script>
