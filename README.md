@@ -2,7 +2,7 @@
 
 **Live site:** https://venkatdinesh.vercel.app/
 
-Applied ML Scientist & AI Engineer with 8+ years building production 
+AI/ML Engineer with 8+ years building production 
 AI systems — GenAI, RAG, agentic architectures, MLOps on Azure & GCP.
 
 ## Stack
@@ -15,11 +15,11 @@ AI systems — GenAI, RAG, agentic architectures, MLOps on Azure & GCP.
 - Dark / Light mode toggle
 - Typing animation hero
 - Live GitHub stats
-- Skills proficiency chart
+- Evidence-based skills section (projects and certifications)
 - Blog section
 - AI chat widget (Claude API — secured via /api/chat proxy)
-- Hire me sticky banner
+- Projects and certifications with verify links
 - Contact form
 
 ## Contact
-venkatdinesh63@gmail.com | linkedin.com/in/venkat-dinesh-s206
+venkatdinesh60@gmail.com | linkedin.com/in/venkatdinesh
