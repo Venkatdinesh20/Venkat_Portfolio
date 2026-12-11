@@ -59,7 +59,7 @@ PREVIOUS ROLE: Jay Analytix Inc (DeskIQ.ai) — AI/ML Engineer Intern Feb 2025 t
 - Twilio telephony, GPT-4.1 and Claude Sonnet 4.5 as LLMs
 - Agentic tool system (8 custom tools), RAG with hallucination prevention
 - 71-permission RBAC, 365-day audit logging, GKE autoscaling, GitHub Actions CI/CD
-- Live RAG system: venkatdinesh-rag.hf.space (BM25+FAISS, cross-encoder reranking, 50+ tests)
+- Live RAG system: venkatdinesh-rag.hf.space (BM25+FAISS, cross-encoder reranking, 222 tests)
 
 PREVIOUS: Lead Data Scientist at Vreedhi Financial Services — Jun 2023 to Jan 2025
 - Regulated fintech/lending on Azure ML
@@ -75,7 +75,7 @@ TOTAL EXPERIENCE: 8 years — use "8+ years"
 
 KEY PROJECTS:
 - RegGuard (github.com/Venkatdinesh20/regguard-agent): multi-agent AML investigation on LangGraph — LLM supervisor + 4 specialist agents, deterministic 10-rule risk engine, 8 guardrails, human-in-the-loop approval; 154 tests, 96% coverage.
-- Helix RAG (live: venkatdinesh-rag.hf.space, code: github.com/Venkatdinesh20/Helix_Rag): hybrid BM25+FAISS retrieval with RRF, cross-encoder reranking, cited answers, guardrails, streaming, per-query tracing; 214 automated tests and an evaluation harness; Docker on Hugging Face Spaces. $0/month infra cost.
+- Helix RAG (live: venkatdinesh-rag.hf.space, code: github.com/Venkatdinesh20/Helix_Rag): hybrid BM25+FAISS retrieval with RRF, cross-encoder reranking, cited answers, guardrails, streaming, per-query tracing; 222 automated tests and an evaluation harness that scores refusals (17-question set incl. near-miss and unanswerable cases: 100% correct refusals, 0% false refusals); Docker on Hugging Face Spaces. $0/month infra cost.
 - DeskIQ.ai Voice AI Platform: 557 FastAPI endpoints, 42 modules, 8 tool schemas, GKE autoscaling, live in production
 - Fraud Detection (Vreedhi): XGBoost, 90% precision, $500K savings, SHAP for compliance
 - OCR Pipeline (Vreedhi): Azure Form Recognizer, 50% manual reduction
