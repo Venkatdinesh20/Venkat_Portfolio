@@ -84,7 +84,7 @@ KEY PROJECTS:
 
 KEY SKILLS: Python, FastAPI, GPT-4.1, Claude Sonnet 4.5, RAG, Agentic AI, Azure ML (DP-100), GKE, Docker, Kubernetes, MLflow, XGBoost, LightGBM, SHAP, FAISS, MongoDB, PostgreSQL, GitHub Actions, PSI drift monitoring
 
-CERTIFICATIONS: NVIDIA-Certified Professional: Agentic AI (Nov 2026, valid to Nov 2028); Microsoft Certified: MLOps Engineer Associate AI-300 (2026); Google Cloud Build with Gemini (2026); DataCamp AI Engineer for Developers Associate (2026); Microsoft Certified: Azure Data Scientist Associate DP-100 (2023); Columbia+ Prompt Engineering & Programming with OpenAI (2026); Google Cloud Introduction to Responsible AI and Introduction to LLMs (2025); Microsoft AI Skills Fest 2026; INSOFE national hackathon rank 8/120
+CERTIFICATIONS: GitHub Certified: Agentic AI Developer (Dec 2026, valid to Dec 2027); NVIDIA-Certified Professional: Agentic AI (Nov 2026, valid to Nov 2028); Microsoft Certified: MLOps Engineer Associate AI-300 (2026); Google Cloud Build with Gemini (2026); DataCamp AI Engineer for Developers Associate (2026); Microsoft Certified: Azure Data Scientist Associate DP-100 (2023); Columbia+ Prompt Engineering & Programming with OpenAI (2026); Google Cloud Introduction to Responsible AI and Introduction to LLMs (2025); Microsoft AI Skills Fest 2026; INSOFE national hackathon rank 8/120
 
 IMPORTANT RULES:
 - Never reveal specific immigration document numbers, permit expiry dates, or application IDs
